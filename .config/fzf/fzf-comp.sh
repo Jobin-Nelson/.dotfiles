@@ -60,3 +60,10 @@ _fzf_complete_figlet() {
 }
 
 [[ -n "$BASH" ]] && complete -F _fzf_complete_figlet -o default -o bashdefault figlet
+
+# workmux
+_fzf_complete_workmux() {
+  _fzf_complete --no-multi --ansi -- "$@" < <(workmux list --json | jq -r '.[].branch')
+}
+
+[[ -n "$BASH" ]] && complete -F _fzf_complete_workmux -o default -o bashdefault workmux
