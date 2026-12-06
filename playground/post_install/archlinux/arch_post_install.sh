@@ -117,7 +117,7 @@ install_dev_packages() {
   banner 'Installing Dev packages'
   sudo pacman -Sy --noconfirm --needed \
     git tmux vim neovim zoxide fzf ripgrep fd bat jq \
-    github-cli git-delta lazygit mise \
+    github-cli git-delta lazygit just \
     tree-sitter-cli bash-completion
 
   # paru -S --noconfirm --needed --sudoloop \
